@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OKTOBAR2-2024/OKTOBAR2-2024.vcxproj" />
+</Solution>
